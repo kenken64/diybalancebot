@@ -1,0 +1,14 @@
+# Local environment files
+.env
+
+# Tool outputs
+/tools/out/
+
+# PlatformIO build artifacts
+.pio/
+
+# OS/editor noise
+.DS_Store
+*.log
+.vscode/
+.pio
